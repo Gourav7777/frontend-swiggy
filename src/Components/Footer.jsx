@@ -36,6 +36,9 @@ function Footer() {
                 <li class="mb-4">
                     <a href="#" class="hover:underline">Facebook</a>
                 </li>
+                 <li class="mb-4">
+                    <a href="#" class="hover:underline">Instagram</a>
+                </li>
                 <li class="mb-4">
                     <a href="#" class="hover:underline">Contact Us</a>
                 </li>
